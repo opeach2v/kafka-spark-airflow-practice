@@ -1,0 +1,14 @@
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments and bytecode
+/.venv/
+/.venv-spark/
+__pycache__/
+*.py[cod]
+
+# Local Spark output and macOS metadata
+/spark-warehouse/
+.DS_Store
